@@ -1,0 +1,50 @@
+# Roberto Rodrigues-Filho
+
+> Assistant Professor in the Department of Computer Science (CIC) at the University of Brasília (UnB), Brazil. Researches the computing continuum (IoT, edge and cloud as a single infrastructure) and the use of AI, particularly reinforcement learning, to manage it autonomously.
+
+Name variants in publications: Rodrigues-Filho, R.; Rodrigues Filho, R.; Rodrigues Filho, R. V.
+
+## Research areas
+
+- Computing continuum: seamless integration of IoT devices, edge and cloud resources into a single computing infrastructure
+- Programming models: freeing developers from deciding in advance where each part of an application will run
+- Reinforcement learning for autonomous management: when and where services should be placed, moved or replicated
+- Digital twins: evaluating decisions before they are applied to live systems
+- Quantum computing in the continuum: including quantum algorithms to control drones and avoid collisions
+- Security of AI models: protecting the models that control and manage these infrastructures
+- Emergent software systems: software that learns at runtime how to optimize its own performance (earlier work that the current research builds on)
+
+## Background
+
+- University of Brasília (UnB), Assistant Professor, 2025 to present
+- Federal University of Santa Catarina (UFSC), Assistant Professor, 2023 to 2025
+- University of Campinas (Unicamp), Postdoctoral Researcher, 2022
+- Federal University of Goiás (UFG), Postdoctoral Fellow, 2020 to 2022
+- Lancaster University, UK, Research Associate, 2017 to 2020
+- Ph.D. in Computer Science, Lancaster University, 2018
+- M.Sc. (2013) and B.Sc. (2010) in Computer Science, Federal University of Goiás
+
+## Current projects
+
+- SMARTNESS, SMART NEtworks and ServiceS for 2030 (FAPESP, Unicamp), Research Associate, 2024 to present
+- ICoNIoT, Intelligent Communication Networks and the Internet of Things (INCT, CNPq and CAPES), Researcher, 2024 to present
+
+## Pages
+
+- [About](https://robertovrf.github.io/): biography and research interests
+- [Publications](https://robertovrf.github.io/publications.html): full list with DOI and PDF links
+- [Research projects](https://robertovrf.github.io/research.html): descriptions, funding agencies and roles
+- [Awards](https://robertovrf.github.io/awards.html): paper awards, honorable mentions and scholarships
+- [News](https://robertovrf.github.io/news.html): accepted papers, awards and events
+- [Teaching](https://robertovrf.github.io/teaching.html): graduate and undergraduate courses
+- [Students](https://robertovrf.github.io/students.html): current and former students
+- [Prospective students](https://robertovrf.github.io/prospective-students.html): how to get in touch and current topics
+- [Services](https://robertovrf.github.io/services.html): reviewing, committees and outreach
+
+## Profiles
+
+- [ORCID](https://orcid.org/0000-0002-3323-0246)
+- [Google Scholar](https://scholar.google.com/citations?user=zxF9HOcAAAAJ)
+- [Lattes](http://lattes.cnpq.br/3150867071308016)
+- [GitHub](https://github.com/robertovrf)
+- [CV (PDF)](https://robertovrf.github.io/pdfs/roberto-cv.pdf)
